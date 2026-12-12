@@ -1,0 +1,21 @@
+Provider Code,Provider Name,Tier,Facility Type,County
+PRV101,Riverside Premier Hospital,Tier 1,Hospital,Nairobi
+PRV102,Westlands Medical Centre,TIER 1,Hospital,Nairobi
+PRV103,Upperhill Specialist Hospital,Tier 1,Hospital,Nairobi
+PRV104,Nyali Coast Hospital,Tier 1,Hospital,Mombasa
+PRV201,Thika Road Hospital,Tier 2,Hospital,Kiambu
+PRV202,Eastlands Mission Hospital,Tier 2,Hospital,Nairobi
+PRV203,Kiambu Road Hospital,Tier 2,Hospital,Nairobi
+PRV204,Rift Valley Hospital,Tier 2,Hospital,Nakuru
+PRV205,Coastline Hospital,tier 2,Hospital,Mombasa
+PRV206,Lakeview Medical Centre,Tier 2,Hospital,Kisumu
+PRV301,Jamhuri Health Clinic,Tier 3,Clinic,Nairobi
+PRV302,Githurai Medical Centre,Tier 3,Clinic,Nairobi
+PRV303,Ruiru Community Clinic,Tier 3,Clinic,Kiambu
+PRV304,Likoni Family Clinic,Tier 3,Clinic,Mombasa
+PRV305,Kondele Medical Clinic,Tier 3,Clinic,Kisumu
+PRV306,Lanet Health Centre,Tier 3,Clinic,Nakuru
+PRV401,Bright Smile Dental Clinic,Standalone,Dental,Nairobi
+PRV402,Pearl Dental Centre,Standalone,Dental,Mombasa
+PRV501,ClearView Opticians,Standalone,Optical,Nairobi
+PRV502,Sharp Eye Opticians,Standalone,Optical,Kisumu

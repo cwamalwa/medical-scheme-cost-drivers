@@ -1,0 +1,4 @@
+category,cadre,op_panel,ip_panel,op_limit_per_family_kes,ip_limit_per_family_kes,dental_limit_per_person_kes,optical_limit_per_person_kes,premium_per_life_pa
+A,Management,"Tier 1, Tier 2, Tier 3","Tier 1, Tier 2, Tier 3",200000,2000000,30000,30000,52000
+B,Middle management,"Tier 1, Tier 2, Tier 3","Tier 2, Tier 3 (Tier 1 on referral)",100000,1000000,20000,20000,42000
+C,Unionisable staff,"Tier 2, Tier 3","Tier 2, Tier 3 (Tier 1 on referral)",60000,500000,15000,15000,30000

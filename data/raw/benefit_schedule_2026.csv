@@ -1,0 +1,4 @@
+Category,Cadre,OP Panel,IP Panel,OP Limit per Family (KES),IP Limit per Family (KES),Dental Limit per Person (KES),Optical Limit per Person (KES),Annual Premium per Life (KES)
+A,Management,"Open (Tier 1, Tier 2, Tier 3)","Open (Tier 1, Tier 2, Tier 3)",200000,2000000,30000,30000,52000
+B,Middle management,"Open (Tier 1, Tier 2, Tier 3)","Open (Tier 1, Tier 2, Tier 3)",100000,1000000,20000,20000,42000
+C,Unionisable staff,"Open (Tier 1, Tier 2, Tier 3)","Open (Tier 1, Tier 2, Tier 3)",60000,500000,15000,15000,30000

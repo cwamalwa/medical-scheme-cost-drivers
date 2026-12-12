@@ -1,0 +1,25 @@
+table,issue,rows_affected,treatment
+all,"Inconsistent column names ('Member No.', 'Service/Admission Date', 'DischargeDate')",0,Converted to snake_case
+claims,Exact duplicate rows (double-loaded batch),272,Dropped
+claims,"Claim status in 7 spellings (Paid, Declined, APPROVED...)",4073,Mapped to Approved / Rejected
+claims,"Benefit in 12 spellings (OP, IN-PATIENT, Optics...)",5430,Mapped to 4 benefits
+claims,"Admission type casing (DIRECT, REFERRAL)",156,Title-cased
+claims,"Member numbers in 3 formats (sll0012301, 'SLL00123 01')",1663,Rebuilt canonical SLL#####-## key
+claims,Provider as free text: 37 spellings for 20 providers,3864,Normalised + fuzzy-matched to codes; mapping reviewed
+claims,"Amount billed as text ('KES 4,500', 'Ksh4500', '4,500.00')",7422,Parsed to numeric
+claims,Amount billed about 100x approved (extra zeros typed),6,Divided by 100; approved amount (system field) used for cost
+claims,"Reversal lines (negative, suffix -R)",35,Kept; they net off the original
+claims,Resubmitted claims under a new claim number,98,Dropped the later copy
+claims,US-format dates (mm/dd/yyyy) from one Tier 1 hospital's system,1287,Format inferred per provider
+claims,Excel serial dates (e.g. 46100),437,Converted from 1899-12-30 base
+claims,Missing service/admission date,270,Imputed = received date - provider/benefit median lag; flagged
+claims,Discharge date before admission date,13,"LOS set to null (cost kept, excluded from LOS analysis)"
+claims,Pre-auth number format drift (PA-12345 vs PA/12345/26),56,Standardised to PA/#####/26
+claims,Admissions paid without a pre-auth number,30,Flagged as control gap
+claims,"ICD-10 casing / sub-codes (j06, I10.9)",1985,"Upper-cased, 3-char category"
+claims,Missing diagnosis,569,Labelled UNKNOWN; cost kept
+members,Duplicated member rows,25,Dropped
+members,"Benefit category in 13 labels (Cat C, UNIONISABLE, Category C...)",4222,Mapped to A / B / C
+members,DOB in 3 formats incl. 2-digit years; placeholder 1900-01-01,10,Explicit formats with century pivot; placeholder set to null
+claims,Service date outside member cover period,127,Kept and flagged (recovery opportunity)
+providers,"Tier casing ('TIER 1', 'tier 2')",2,Title-cased
