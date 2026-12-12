@@ -12,7 +12,7 @@
 
 *Savanna Logistics Ltd* has a staff medical scheme with *Jamii Assurance*: 5,435 lives in three staff categories, no maternity
 benefit, renewing on **1 January 2027**. Ten months into the policy year it is running at a **107% incurred loss ratio**
-against the insurer's **75% target**, which leaves about 15% for admin and a 10% margin.
+against the insurer's **75% target**.
 
 The 2026 scheme runs an **open panel**: every category, from management to unionisable staff, can use any Tier 1, 2 or 3
 provider for outpatient and inpatient care, and no referral is needed for admission. Categories differ only in limits and premium.
