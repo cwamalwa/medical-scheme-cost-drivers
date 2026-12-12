@@ -151,23 +151,6 @@ Supporting actions:
 **Caveats:** the effectiveness rates (90%, 80%, 70%) are assumptions to monitor from January 2027. LOS benchmarks are
 clinical norms set for this exercise. Ten months of data are annualised.
 
-## 9. Tableau
-Extracts and build guide: [`tableau/`](tableau) (four-page story: where's the problem → Tier 1 OP use → admissions → renewal impact).
-*Tableau Public link: add after publishing.*
 
-## 10. Repository structure & how to run
-```
-├── data/raw/        messy source extracts + 2026 benefit schedule
-├── data/clean/      cleaned CSVs, scheme.db (SQLite), data_issues_log.csv
-├── notebooks/       01_data_cleaning.ipynb · 02_cost_drivers_and_renewal.ipynb (+ .py sources)
-├── sql/             01–08: one file per business question
-├── tableau/         extracts + TABLEAU_GUIDE.md
-├── images/          charts used here
-└── scripts/         generate_synthetic_data.py (seeded)
-```
-```bash
-pip install pandas numpy matplotlib jupyter
-python scripts/generate_synthetic_data.py      # optional: regenerate raw data
-jupyter nbconvert --execute --to notebook --inplace notebooks/01_data_cleaning.ipynb
-jupyter nbconvert --execute --to notebook --inplace notebooks/02_cost_drivers_and_renewal.ipynb
-```
+
+
